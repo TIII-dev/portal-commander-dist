@@ -1,5 +1,5 @@
 type: desktop-app
-slug: portal-commander-file-manager-community
+slug: portal-commander-dist
 frameworks:
   - Tauri 2
   - Angular
