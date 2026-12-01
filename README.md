@@ -2,7 +2,7 @@
 
 Fast, free two-panel file manager for Windows with in-panel file preview and editing.
 
-Portal is a fast, two-panel desktop file manager for Windows that stays out of your way. **Really free for personal use.**
+Portal is a fast, two-panel desktop file manager for Windows that stays out of your way. **Free for personal and commercial use.**
 
 Two folders side by side, a keyboard shortcut for everything, and files that open right inside the panel.
 
@@ -17,7 +17,7 @@ Two folders side by side, a keyboard shortcut for everything, and files that ope
 
 ## Really free
 
-Portal is free for personal use — not a trial, not "freemium":
+Portal is free for personal and commercial use — not a trial, not "freemium":
 
 - **No ads.**
 - **No tracking or telemetry.** The app does not collect or send your usage data, files or folder names anywhere.
@@ -130,8 +130,8 @@ Portal is still before its 1.0.0 release, so your reports matter. Found a bug or
 
 ## License
 
-Portal Commander is **free for personal use**: no ads, no tracking, no account and no paid features.
+Portal Commander is **free for personal and commercial use**: no ads, no tracking, no account and no paid features.
 
-Selling, copying, redistribution or modification of the application is not permitted.
+You may distribute complete, unmodified copies free of charge. Modification, reverse engineering and selling the software are restricted; see the [license](LICENSE) for details.
 
 © Vitalii Balabanov
